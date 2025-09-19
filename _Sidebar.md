@@ -1,1 +1,1 @@
-[text](url)https://docs.google.com/spreadsheets/d/17NITz4LAQnnmeO5omVWMCv4aFc1EgdBZ/edit?usp=drive_link&ouid=112997043313728440070&rtpof=true&sd=true
+https://docs.google.com/spreadsheets/d/17NITz4LAQnnmeO5omVWMCv4aFc1EgdBZ/edit?usp=drive_link&ouid=112997043313728440070&rtpof=true&sd=true
